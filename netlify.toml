@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/fde-interview-questions.html"
+  status = 200
+  force = true
+
